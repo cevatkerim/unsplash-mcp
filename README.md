@@ -2,6 +2,10 @@
 
 An MCP (Model Context Protocol) server for fetching photos from [Unsplash](https://unsplash.com) with **proper attribution**. Designed for LLMs building content pages that need properly credited images.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/cevatkerim-unsplash-mcp).
+
 ## Features
 
 - **Search Photos** - Find photos by keyword with filters (color, orientation)
